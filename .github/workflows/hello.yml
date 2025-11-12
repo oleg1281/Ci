@@ -1,0 +1,13 @@
+name: Привет от CI
+
+on:
+  push:                # когда ты отправишь изменения
+    branches: [ main ] # в основную ветку
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Печатаем приветствие
+        run: echo "Привет, Олег! GitHub Actions работает!"
